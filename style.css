@@ -1,0 +1,40 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    background: #222;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+h1 {
+    margin-bottom: 15px;
+    color: #d9ff36;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+button {
+    background: #d9ff36;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
